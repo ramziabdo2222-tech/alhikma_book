@@ -1,0 +1,47 @@
+/* style.css */
+
+body {
+  font-family: 'Tajawal', sans-serif;
+  background-color: #f8f9fa;
+}
+
+/* تحسين الصورة في قسم "من نحن" */
+.about-img {
+  transition: transform 0.3s ease;
+  border: 1px solid #e9ecef;
+}
+.about-img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* تنسيق شريط الصور (Carousel) */
+.carousel-item img {
+  height: 400px;
+  object-fit: cover;
+}
+
+/* روابط الفوتر */
+footer a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+footer a:hover {
+  color: #ffc107;
+}
+
+/* دعم الهواتف */
+@media (max-width: 768px) {
+  .carousel-item img {
+    height: 250px;
+  }
+
+  header nav {
+    font-size: 0.9rem;
+  }
+
+  .about-img {
+    margin-top: 20px;
+  }
+}

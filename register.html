@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"/>
+  <title>إنشاء حساب - دار النور</title>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<LINK rel="stylesheet" href="/css/style.css">
+</head>
+<body class="bg-light">
+
+  <div class="container d-flex min-vh-100 justify-content-center align-items-center">
+    <div class="card shadow-lg" style="max-width: 400px; width: 100%">
+      <div class="card-body p-5">
+        <h2 class="text-center mb-4 fw-bold">إنشاء حساب</h2>
+        <form id="registerForm">
+          <div class="mb-3">
+            <label>الاسم الكامل</label>
+            <input type="text" class="form-control" id="name" required>
+          </div>
+          <div class="mb-3">
+            <label>البريد الإلكتروني</label>
+            <input type="email" class="form-control" id="email" required>
+          </div>
+          <div class="mb-3">
+            <label>كلمة المرور</label>
+            <input type="password" class="form-control" id="password" required minlength="6">
+          </div>
+          <button type="submit" class="btn btn-success w-100">إنشاء حساب</button>
+        </form>
+        <div class="text-center mt-3">
+          <p>لديك حساب؟ <a href="login.html">تسجيل الدخول</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script>
+    document.getElementById("registerForm").onsubmit = function(e) {
+      e.preventDefault();
+      const email = document.getElementById("email").value;
+      if (!email.includes("@")) {
+        alert("البريد الإلكتروني غير صحيح");
+        return;
+      }
+      showToast(); // من main.js
+      this.reset();
+    };
+  </script>
+</body>
+</html>
